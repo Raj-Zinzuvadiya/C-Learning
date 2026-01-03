@@ -3,7 +3,7 @@
 
 int main()
 {
-    printf("Hello Raj and Teesa");
+    printf("Hello Raj");
 
     return 0;
 }
